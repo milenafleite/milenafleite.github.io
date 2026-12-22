@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Milena Leite — Desenvolvedora Júnior</title>
+<meta name="description" content="Portfólio de Milena Leite, desenvolvedora júnior em Python, JavaScript e C++, educadora de tecnologia e robótica, formada em Física pelo IFRJ.">
+<style>
+  :root{
+    --bg:#0b1220; --card:#121c30; --card2:#16233c; --text:#e8eef7; --muted:#9fb0c7;
+    --accent:#38bdf8; --accent2:#818cf8; --border:#22334f;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+  .wrap{max-width:920px;margin:0 auto;padding:0 22px}
+  header{padding:84px 0 56px;text-align:center;background:radial-gradient(ellipse 70% 60% at 50% 0%,#1b2f52 0%,var(--bg) 70%)}
+  .avatar{width:104px;height:104px;border-radius:50%;margin:0 auto 22px;display:flex;align-items:center;justify-content:center;
+    font-size:40px;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--accent),var(--accent2));
+    box-shadow:0 10px 34px rgba(56,189,248,.35)}
+  h1{font-size:clamp(32px,6vw,46px);letter-spacing:-.5px}
+  .role{font-size:clamp(16px,3vw,20px);color:var(--accent);font-weight:600;margin-top:8px}
+  .tagline{color:var(--muted);max-width:640px;margin:16px auto 0;font-size:16.5px}
+  .cta{margin-top:30px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:12px 26px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px;transition:.2s}
+  .btn-primary{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(56,189,248,.4)}
+  .btn-ghost{border:1.5px solid var(--border);color:var(--text)}
+  .btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+  section{padding:52px 0 8px}
+  h2{font-size:26px;margin-bottom:20px;display:flex;align-items:center;gap:12px}
+  h2::after{content:'';flex:1;height:1px;background:var(--border)}
+  .about{color:var(--muted);font-size:16.5px}
+  .about strong{color:var(--text)}
+  .skills{display:flex;flex-wrap:wrap;gap:10px}
+  .chip{background:var(--card);border:1px solid var(--border);border-radius:999px;padding:8px 18px;font-size:14.5px;font-weight:500}
+  .chip.main{border-color:var(--accent);color:var(--accent)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:24px;transition:.2s}
+  .card:hover{transform:translateY(-3px);border-color:var(--accent)}
+  .card .icon{font-size:30px;margin-bottom:12px}
+  .card h3{font-size:18px;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:15px}
+  .tags{margin-top:14px;display:flex;flex-wrap:wrap;gap:6px}
+  .tag{font-size:12px;background:var(--card2);color:var(--accent);border-radius:6px;padding:3px 9px;font-weight:600}
+  .timeline{border-left:2px solid var(--border);padding-left:26px;display:flex;flex-direction:column;gap:28px}
+  .item{position:relative}
+  .item::before{content:'';position:absolute;left:-33px;top:6px;width:12px;height:12px;border-radius:50%;
+    background:var(--accent);box-shadow:0 0 0 4px var(--bg)}
+  .item h3{font-size:17.5px}
+  .item .when{color:var(--accent);font-size:13.5px;font-weight:600;margin:2px 0 6px}
+  .item p{color:var(--muted);font-size:15px}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;text-align:center}
+  .stat{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:24px 12px}
+  .stat .num{font-size:32px;font-weight:800;color:var(--accent)}
+  .stat .lbl{color:var(--muted);font-size:13.5px;margin-top:4px}
+  footer{padding:64px 0 44px;text-align:center;color:var(--muted)}
+  footer .big{font-size:24px;color:var(--text);font-weight:700;margin-bottom:10px}
+  @media(max-width:560px){header{padding:60px 0 40px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="avatar">ML</div>
+    <h1>Milena Leite</h1>
+    <div class="role">Desenvolvedora Júnior · Python · JavaScript · C++</div>
+    <p class="tagline">Educadora de tecnologia e robótica há 4 anos, formada em Física pelo IFRJ.
+      Transformo lógica, pensamento computacional e ciência em código — agora buscando minha
+      primeira oportunidade remota em desenvolvimento de software.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="https://www.linkedin.com/in/milenafleite/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn btn-ghost" href="mailto:milenafleite20@gmail.com">Enviar e-mail</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section>
+    <div class="stats">
+      <div class="stat"><div class="num">4+</div><div class="lbl">anos ensinando programação e robótica</div></div>
+      <div class="stat"><div class="num">3</div><div class="lbl">linguagens principais: Python, JavaScript e C++</div></div>
+      <div class="stat"><div class="num">IFRJ</div><div class="lbl">Licenciatura em Física</div></div>
+      <div class="stat"><div class="num">EN</div><div class="lbl">inglês intermediário</div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Sobre mim</h2>
+    <p class="about">Sou desenvolvedora em transição da <strong>educação em tecnologia</strong>. Nos últimos
+      4 anos, ensinei programação e robótica para crianças, adolescentes e jovens em escolas e projetos
+      de extensão, trabalhando todos os dias com <strong>Python, JavaScript, Scratch, Arduino, micro:bit
+      e LEGO Education</strong>. Ensinar me deu base sólida em lógica de programação, pensamento
+      computacional, depuração de problemas e comunicação técnica — habilidades que levo para o
+      desenvolvimento de software. Minha formação em <strong>Física</strong> completa o perfil com
+      matemática, estatística e análise de dados. Busco uma oportunidade <strong>remota como
+      desenvolvedora júnior, front-end ou back-end</strong>.</p>
+  </section>
+
+  <section>
+    <h2>Habilidades</h2>
+    <div class="skills">
+      <span class="chip main">Python</span>
+      <span class="chip main">JavaScript</span>
+      <span class="chip main">C++</span>
+      <span class="chip">HTML</span>
+      <span class="chip">CSS</span>
+      <span class="chip">Scratch</span>
+      <span class="chip">Arduino</span>
+      <span class="chip">micro:bit</span>
+      <span class="chip">LEGO Education</span>
+      <span class="chip">Eletrônica básica</span>
+      <span class="chip">Pensamento computacional</span>
+      <span class="chip">Lógica de programação</span>
+      <span class="chip">Tecnologias educacionais</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Áreas de atuação e projetos</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="icon">🤖</div>
+        <h3>Robótica educacional</h3>
+        <p>Projetos maker com sensores, motores e automação em sala de aula, unindo eletrônica,
+           programação e resolução de problemas para crianças e adolescentes.</p>
+        <div class="tags"><span class="tag">Arduino</span><span class="tag">micro:bit</span><span class="tag">LEGO Education</span><span class="tag">C++</span></div>
+      </div>
+      <div class="card">
+        <div class="icon">💻</div>
+        <h3>Ensino de programação</h3>
+        <p>Aulas e oficinas de lógica e programação do zero ao código de verdade: do Scratch
+           visual ao Python e JavaScript, com acompanhamento individual dos alunos.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">Scratch</span></div>
+      </div>
+      <div class="card">
+        <div class="icon">🔬</div>
+        <h3>Ciência e dados</h3>
+        <p>Formação em Física com experiência em dados experimentais, estatística, modelagem
+           matemática e divulgação científica em projetos de extensão universitária.</p>
+        <div class="tags"><span class="tag">Física</span><span class="tag">Estatística</span><span class="tag">Análise de dados</span></div>
+      </div>
+      <div class="card">
+        <div class="icon">🚀</div>
+        <h3>Projetos de código</h3>
+        <p>Novos projetos de desenvolvimento em Python, JavaScript e C++ chegando em breve,
+           com código aberto e demonstrações ao vivo.</p>
+        <div class="tags"><span class="tag">Em breve</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Trajetória</h2>
+    <div class="timeline">
+      <div class="item">
+        <h3>Professora de Robótica e Programação — Legacy School</h3>
+        <div class="when">2026 – atual · Rio de Janeiro, RJ</div>
+        <p>Aulas de robótica e programação com projetos maker que unem tecnologia, criatividade e resolução de problemas.</p>
+      </div>
+      <div class="item">
+        <h3>Instrutora de Robótica e Programação — SchoolTech</h3>
+        <div class="when">2022 – atual · Rio de Janeiro, RJ</div>
+        <p>Ensino de lógica de programação, pensamento computacional e eletrônica básica em escolas atendidas pela empresa.</p>
+      </div>
+      <div class="item">
+        <h3>Tutora de Programação — Kodland</h3>
+        <div class="when">2022 – 2024 · Remoto</div>
+        <p>Tutoria online de programação para crianças e adolescentes, com acompanhamento individual do aprendizado.</p>
+      </div>
+      <div class="item">
+        <h3>Docente — IFRJ</h3>
+        <div class="when">2019 – 2022 · Rio de Janeiro, RJ</div>
+        <p>Formação de professores em robótica educacional, oficinas de programação e eletrônica, divulgação científica e extensão.</p>
+      </div>
+      <div class="item">
+        <h3>Docente — Secretaria de Educação do RJ</h3>
+        <div class="when">2019 – 2022 · Rio de Janeiro, RJ</div>
+        <p>Aulas de Física para o ensino médio com tecnologias educacionais e práticas experimentais.</p>
+      </div>
+      <div class="item">
+        <h3>Licenciatura em Física — IFRJ</h3>
+        <div class="when">2017 – 2023</div>
+        <p>Formação em Física com projetos de extensão e divulgação científica em robótica e programação.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="big">Vamos conversar?</div>
+    <p>Estou em busca de uma oportunidade remota como desenvolvedora júnior.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="mailto:milenafleite20@gmail.com">milenafleite20@gmail.com</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/milenafleite/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <p style="margin-top:34px;font-size:13.5px">© 2026 Milena Leite · Nilópolis, RJ, Brasil</p>
+  </div>
+</footer>
+
+</body>
+</html>
